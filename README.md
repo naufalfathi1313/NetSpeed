@@ -56,5 +56,4 @@ bash ~/Downloads/netspeed-install.sh uninstall
 - Script ini mengompilasi app di Mac kamu sendiri ke `~/Applications/NetSpeed.app`. Baca isinya dulu sebelum menjalankan, seperti script apa pun dari internet.
 
 ---
-
-Dibuat dengan bantuan Claude.
+Made with Claude as a Decision Support
